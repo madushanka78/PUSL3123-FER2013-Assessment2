@@ -20,3 +20,6 @@ venv/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Locally saved model checkpoints
+checkpoints/
