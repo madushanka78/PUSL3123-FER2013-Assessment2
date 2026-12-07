@@ -1,0 +1,22 @@
+
+# Dataset and compressed archives
+data/
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
