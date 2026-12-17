@@ -1,4 +1,4 @@
-
+﻿
 # FER2013 Facial Expression Recognition
 
 ## PUSL3123 - Assessment 2
@@ -19,7 +19,7 @@ using Convolutional Neural Networks (CNNs) and the FER2013 dataset.
 
 - Python
 - PyTorch
-- Google Colab
+- Visual Studio Code
 - OpenCV
 - GitHub
 
@@ -35,4 +35,5 @@ using Convolutional Neural Networks (CNNs) and the FER2013 dataset.
 
 ## Project Status
 
-In development.
+Implementation complete. Best model: Baseline CNN. Validation accuracy: 55.28%. Final test accuracy: 55.89%. Webcam tested successfully. See docs/RUNS_AND_RESULTS.md for full results.
+

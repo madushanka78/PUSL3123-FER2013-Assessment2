@@ -1,29 +1,149 @@
-# Assessment 2 submission and video checklist
 
-Based on the provided PUSL3123 Assessment Brief 2026-27, Assessment 2:
+# Assessment 2 - Submission and Video Checklist
 
-1. Group implementation report (PDF, 3,000 words), prepared separately by the report team member. Reported numbers must match the specific run (see `RUNS_AND_RESULTS.md`).
-2. Source code (ZIP): Python code for preprocessing, training, comparison/evaluation, real-time inference and an executable README/instructions. Archive this Git repository's tracked content after committing it.
-3. Video demonstration: MP4 **4-5 minutes** showing live face detection and expression classification, CNN architecture and training explanation, experimental findings and why the final model was selected; **all group members should participate**.
-4. Complete and sign the generative AI declaration. The brief limits the listed permitted Assisted Work uses to A1, A2 and A4. Since AI-assisted coding was involved, seek confirmation from the module leader about compliance and declare actual use accurately. Never misrepresent code authorship.
-5. Submit required deliverables to university DLE. The GitHub link alone is not a substitute for the required DLE submissions.
+## Project Information
 
-## To run the archived webcam demo on Windows
+Module: PUSL3123 - AI and Machine Learning
 
-Open a terminal in this repository root. Install dependencies:
+Assessment: Assessment 2 - Facial Expression Recognition
 
-```powershell
-py -m pip install -r requirements.txt
-```
+Implementation environment: Windows, Visual Studio Code,
+Python, PyTorch, and OpenCV.
 
-Run the original app with its matching exported trained model:
+This project uses the December 2026 locally trained CNN models.
+The previous November 2026 Google Colab experiment is archived
+separately and is not used for the current project results.
 
-```powershell
-py webcam/webcam_app.py
-```
+## 1. Implementation Report
 
-Ensure Windows camera permission is enabled. Press Q to quit. Predictions are visible facial-expression classifications, not reliable statements about a person's inner emotions.
+Submit a group implementation report in PDF format
+with approximately 3,000 words.
 
-## Video privacy
+The report should include:
 
-Avoid adding video recordings of identifiable people to a public GitHub repository without their permission. Submit the required MP4 through the university-approved DLE submission location.
+- FER2013 dataset description and preprocessing
+- Baseline CNN architecture and training process
+- Four model improvement experiments
+- Model comparison and selection
+- Final test evaluation and confusion matrix
+- Real-time webcam application
+- Discussion of limitations and improvements
+- Individual group member contributions
+
+The report must use results from the current local training run.
+
+### Final Model Results
+
+Selected Model: Baseline CNN
+
+- Validation Accuracy: 55.28%
+- Final Test Accuracy: 55.89%
+- Macro Precision: 55.33%
+- Macro Recall: 52.13%
+- Test Images: 7,178
+
+## 2. Source Code Submission
+
+Submit a ZIP archive containing:
+
+- Python source code for dataset preprocessing
+- CNN model implementations
+- Training and improvement experiments
+- Model comparison and evaluation
+- Real-time webcam application
+- Selected trained CNN model
+- README and dependency instructions
+- Available experiment results and graphs
+
+The source code is version-controlled using GitHub.
+
+Repository:
+https://github.com/madushanka78/PUSL3123-FER2013-Assessment2
+
+The FER2013 dataset and local training checkpoints are
+excluded from the GitHub repository.
+
+## 3. Video Demonstration
+
+Submit an MP4 video lasting 4-5 minutes.
+
+The video should demonstrate:
+
+1. Introduction to the FER2013 project
+2. CNN architecture and model training explanation
+3. Results of the four improvement experiments
+4. Final model selection and evaluation results
+5. Live webcam face detection
+6. Facial expression predictions and confidence scores
+7. Observed limitations and conclusion
+
+All group members should participate in the presentation.
+
+## 4. Run the Webcam Application
+
+From the repository root on Windows, install dependencies:
+
+    py -m pip install -r requirements.txt
+
+Run the webcam application using the selected
+December 2026 locally trained Baseline CNN model:
+
+    py webcam/webcam_app.py
+
+The application detects faces and displays the predicted
+facial expression category with a confidence score.
+
+Press Q to close the webcam window.
+
+Ensure Windows camera permission is enabled.
+
+Predictions are classifications of visible facial
+expressions and do not determine a person's actual
+emotional state.
+
+## 5. Generative AI Declaration
+
+Complete and sign the university's Generative AI Declaration.
+
+The assessment brief identifies Assisted Work and lists
+A1 (Idea Generation), A2 (Planning and Structuring),
+and A4 (Language Refinement) as acceptable uses.
+
+Because AI-assisted coding was involved, confirm its
+acceptability with the module leader and accurately
+declare the actual use of AI.
+
+All group members must understand and be able to explain
+the submitted implementation.
+
+## 6. Final DLE Submission
+
+The group must submit the required deliverables through
+the university DLE:
+
+- Implementation Report (PDF)
+- Source Code (ZIP)
+- Video Demonstration (MP4, 4-5 minutes)
+- Signed Generative AI Declaration as an appendix
+
+The GitHub repository link alone is not a replacement
+for the required DLE submissions.
+
+## 7. Video Privacy
+
+Do not upload identifiable webcam recordings to a public
+GitHub repository without permission.
+
+Submit the demonstration video through the university's
+approved DLE submission area.
+
+## 8. Project Backups
+
+The previous Google Colab experiment is backed up
+separately in Google Drive.
+
+The current local training checkpoints are also backed
+up in Google Drive.
+
+The final source code ZIP should be regenerated after
+the final GitHub cleanup commit.
