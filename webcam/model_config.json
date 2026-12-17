@@ -1,0 +1,23 @@
+{
+    "model": "BaselineCNN",
+    "classes": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sad",
+        "surprise"
+    ],
+    "image_size": [
+        48,
+        48
+    ],
+    "channels": 1,
+    "normalization_mean": [
+        0.5
+    ],
+    "normalization_std": [
+        0.5
+    ]
+}

@@ -1,0 +1,6 @@
+Model,Best Epoch,Validation Accuracy (%),Validation Loss,File
+Baseline CNN,10,55.31173807035876,1.2511465386288043,baseline_best.pt
+BatchNorm CNN,8,54.858934169278996,1.2136553192504065,batchnorm_best.pt
+Augmentation CNN,10,53.77917102055033,1.2081319903795913,augmentation_best.pt
+Dropout CNN,10,53.291536050156736,1.2326000698017185,dropout_best.pt
+Learning Rate CNN,10,48.90282131661442,1.3107309727584058,learning_rate_best.pt
