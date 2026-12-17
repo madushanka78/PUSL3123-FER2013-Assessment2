@@ -1,0 +1,7 @@
+{
+    "model": "baseline",
+    "test_images": 7178,
+    "test_accuracy": 0.5589300640847032,
+    "macro_precision": 0.5533266097075312,
+    "macro_recall": 0.5212893167768646
+}
