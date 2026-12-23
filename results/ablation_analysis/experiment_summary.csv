@@ -1,0 +1,6 @@
+model,saved_epoch,train_accuracy_pct,val_accuracy_pct,val_loss,generalisation_gap_pp,accuracy_difference_pp
+baseline,9,64.01,55.28,1.2105,8.73,0.0
+dropout,10,54.07,53.95,1.2296,0.12,-1.32
+augmentation,9,55.08,54.55,1.2019,0.54,-0.73
+batchnorm,9,61.82,53.64,1.2091,8.18,-1.64
+learning_rate,9,52.61,49.53,1.3091,3.08,-5.75
